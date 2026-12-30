@@ -16,6 +16,5 @@ Wymagany jest system Windows i .NET 10 SDK.
 
     dotnet run --project WypozyczalniaPojazdow
 
-W Visual Studio: otwórz plik `WypozyczalniaPojazdow.slnx` i naciśnij F5.
 
 Dane są zapisywane w katalogu `dane` obok pliku wykonywalnego.
